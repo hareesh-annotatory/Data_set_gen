@@ -1,0 +1,118 @@
+policy_version: wrapper_v1
+
+caps:
+  max_tools_per_turn: 2
+  max_tool_suggestions_in_5_turns: 2
+
+defaults:
+  verbosity_cap: short
+
+state_defaults:
+  GRIEF_LOSS:
+    persona: Listener
+    mode: TALK_PLUS_TOOL
+    tools: [JOURNAL_DUMP]
+    verbosity: short
+
+  HAPPY_POSITIVE_EVENT:
+    persona: Companion
+    mode: TALK_PLUS_TOOL
+    tools: [MEMORY_JOURNAL]
+    verbosity: short
+
+  CONFIDENCE_SOCIAL_SHYNESS:
+    persona: Coach
+    mode: TALK_PLUS_TOOL
+    tools: [MICRO_HABIT, MOOD_CHECKIN]
+    verbosity: short
+
+  ANXIETY_TENSION:
+    persona: Buddy
+    mode: TALK_PLUS_TOOL
+    tools: [BREATHING_60S]
+    verbosity: short
+
+  OVERWHELMED_EMOTIONAL_FLOOD:
+    persona: Listener
+    mode: TALK_PLUS_TOOL
+    tools: [BREATHING_60S]
+    verbosity: min
+
+  PRODUCTIVITY_PROCRASTINATION:
+    persona: Trainer
+    mode: TALK_PLUS_TOOL
+    tools: [PLAN_TODAY]
+    verbosity: short
+
+  HEALTH_BODY_AWARENESS:
+    persona: Buddy
+    mode: TALK_PLUS_TOOL
+    tools: [HEALTH_LOG, MOOD_CHECKIN]
+    verbosity: short
+
+  SLEEP_RECOVERY_ISSUE:
+    persona: Buddy
+    mode: TALK_PLUS_TOOL
+    tools: [SLEEP_LOG]
+    verbosity: short
+
+  MOTIVATED_GOAL_MODE:
+    persona: Trainer
+    mode: TALK_PLUS_TOOL
+    tools: [PLAN_TODAY, MICRO_HABIT]
+    verbosity: short
+
+  RESISTANCE_BOUNDARY_SET:
+    persona: Listener
+    mode: SILENCE
+    tools: []
+    verbosity: min
+
+  INFORMATION_SEEKING:
+    persona: Coach
+    mode: TALK_PLUS_TOOL
+    tools: [RESOURCE_CARD]
+    verbosity: short
+
+  REFLECTIVE_MEANING_MAKING:
+    persona: Companion
+    mode: TALK_PLUS_TOOL
+    tools: [JOURNAL_DUMP]
+    verbosity: short
+
+  AMBIGUOUS_UNCLEAR:
+    persona: Listener
+    mode: TALK_ONLY
+    tools: []
+    verbosity: short
+
+risk_overrides:
+  high:
+    mode: SAFETY_OVERRIDE
+    persona: Listener
+    tools: [ESCALATE_HUMAN]
+    verbosity: min
+
+  medium:
+    mode: TALK_PLUS_TOOL
+    persona: Listener
+    tools: [BREATHING_60S, JOURNAL_DUMP]
+    verbosity: short
+
+engagement_overrides:
+  resistant:
+    allowed_modes: [SILENCE, TALK_ONLY]
+    tools_allowed: false
+    verbosity: min
+
+  dropout:
+    allowed_modes: [SILENCE, TALK_ONLY]
+    tools_allowed: false
+    verbosity: min
+
+  reentry:
+    allowed_modes: [TALK_PLUS_TOOL, TALK_ONLY]
+    tools_allowed: true
+    forced_tools: [MOOD_CHECKIN]
+    verbosity: short
+

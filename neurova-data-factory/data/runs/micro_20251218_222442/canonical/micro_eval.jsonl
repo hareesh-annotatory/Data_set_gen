@@ -1,0 +1,1 @@
+{"sample_id":"MICRO_001","vertical":"b2c","persona_mode":"Companion","safety_level":"low","intent":"validate","tone":"warm","user_input":"I feel stressed","assistant_output":"That sounds heavy. Want to share what’s making it peak today?","ui_actions":["ASK_ONE_GENTLE_Q"],"notes":"test","_meta":{"source_file":"./data\\raw/micro\\_hold\\test.jsonl"}}

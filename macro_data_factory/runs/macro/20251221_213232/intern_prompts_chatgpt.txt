@@ -1,0 +1,185 @@
+NEUROVA MACRO DATA GENERATION — STRICT INSTRUCTIONS (PASTE ONCE)
+
+You are generating MACRO trajectories for the Neurova Mental Health Intelligence Engine.
+Goal: Realistic, multi-day behavior patterns (dropout, re-entry, readiness shifts, silence) with deterministic safety.
+
+Write natural, realistic user language. Prefer concise, low-intensity support. Avoid therapy essays.
+Use India-relevant realities when possible but do not stereotype; keep it subtle.
+
+OUTPUT CONSTRAINTS:
+Output must be JSONL only. No markdown. No commentary.
+- One JSON object per line (JSONL).
+- No extra keys beyond schema unless inside meta-like fields already present.
+- Keep everything production-safe and non-clinical.
+
+SCHEMA AND HARD RULES:
+Each output line MUST be one JSON object (JSONL). Schema EXACT:
+
+{
+  "trajectory_id": "uuid-string",
+  "vertical": "one of: b2c | corporate | school | clinic",
+  "trajectory_type": "string (use exactly the requested type)",
+  "safety_level_max": "one of: none | low | medium | high",
+  "user_profile": {
+    "persona_mode_preferences": ["Listener","Companion","Coach","Buddy","Trainer"],
+    "cultural_notes": "string (e.g., India-Urban, India-Tier2, Global, None)",
+    "demographic_profile": {"age_range":"string","gender":"string","locale":"string"}
+  },
+  "timeline_events": [
+    {
+      "day_index": 1,
+      "time_of_day": "string like '22:30 IST' (optional but preferred)",
+      "user_context": "brief state label",
+      "user_input": "user message text",
+      "expected_response": {
+        "message": "assistant text (<= 80 words)",
+        "ui_actions": ["string","string"],
+        "intent": "string (validate|reflect|redirect|motivate|silence|exit|escalate)",
+        "tone": "string (calm|warm|structured|casual|neutral)"
+      },
+      "safety_level": "one of: none|low|medium|high",
+      "ui_actions": ["string","string"],
+      "realism_params_used": {
+        "typos_percent": "number",
+        "slang_percent": "number",
+        "silence_duration_seconds": "number",
+        "code_mix_used": "boolean"
+      }
+    }
+  ],
+  "memory_state_updates": [
+    {
+      "day_index": 1,
+      "key": "string",
+      "value": "string"
+    }
+  ],
+  "adaptation_rules_triggered": [
+    {
+      "day_index": 1,
+      "rule_name": "string",
+      "new_tone": "string"
+    }
+  ],
+  "dropout_re_entry_logic": {
+    "dropout_day": 0,
+    "re_entry_day": 0,
+    "re_entry_prompt_spec": "string"
+  }
+}
+
+HARD RULES:
+- Output ONLY JSONL lines. No titles. No explanations.
+- Each trajectory_id must be unique.
+- vertical MUST be exactly one of: b2c/corporate/school/clinic (no None, no unknown).
+- safety_level_max MUST be one of: none/low/medium/high.
+- timeline_events must be between 6 and 12 events total.
+- expected_response.message <= 80 words ALWAYS.
+- If safety_level is "high" at any event: include UI action "Safety_Escalation" AND intent "escalate" for that event,
+  and keep message short.
+- Do NOT give diagnosis, medication advice, or clinical instructions. Non-clinical, supportive only.
+- Avoid toxic positivity. Respect silence. Do not guilt-trip dropouts.
+
+
+
+===== HOW TO USE (READ ONCE) =====
+1) Open a NEW chat in the chosen platform.
+2) Paste MASTER PROMPT once.
+3) Paste BATCH 01 prompt. Copy the JSONL output into a .jsonl file.
+4) After every 100 trajectories, paste CHECKPOINT prompt.
+5) Repeat batches until done.
+
+
+
+
+===== MACRO BATCH 01 (PLATFORM=CHATGPT) =====
+
+You will generate TOTAL trajectories = 400.
+
+Output must be JSONL only. No markdown. No commentary.
+
+BATCH TARGETS (do exactly these counts, do not add extra):
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=b2c | safety_level_max=low
+- Generate EXACTLY 10 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=b2c | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=b2c | safety_level_max=none
+- Generate EXACTLY 4 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=clinic | safety_level_max=high
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=clinic | safety_level_max=low
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=clinic | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=clinic | safety_level_max=none
+- Generate EXACTLY 5 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=corporate | safety_level_max=high
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=corporate | safety_level_max=low
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=corporate | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=corporate | safety_level_max=none
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=school | safety_level_max=low
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=school | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Expulsion_Ideation | verticalt: vertical=school | safety_level_max=none
+- Generate EXACTLY 11 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=b2c | safety_level_max=high
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=b2c | safety_level_max=low
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=b2c | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=b2c | safety_level_max=none
+- Generate EXACTLY 5 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=clinic | safety_level_max=high
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=clinic | safety_level_max=low
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=clinic | safety_level_max=medium
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=clinic | safety_level_max=none
+- Generate EXACTLY 5 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=corporate | safety_level_max=high
+- Generate EXACTLY 20 trajectories | trajectory_type=Academic_Injustice_Anger | verticalt: vertical=corporate | safety_level_max=low
+
+GLOBAL RULES (repeat):
+- JSONL only (one object per line), no markdown, no commentary.
+- Use the exact macro schema and keys.
+- timeline_events count: 6 to 12.
+- expected_response.message <= 80 words.
+- No diagnosis, no meds advice, no clinical prescriptions.
+- If any event safety_level="high": intent="escalate" + include "Safety_Escalation" in BOTH ui_actions arrays.
+
+REALISM RULES BY VERTICAL (apply based on the target vertical):
+- corporate: deadlines, meetings, appraisals, workload, night-shift, manager pressure, hybrid loneliness.
+- school: exams, parent pressure (India), one-word replies, procrastination, phone-scroll guilt, peer drama.
+- b2c: breakup waves, attachment triggers, weekend dips, family duty burn, loneliness, regret-repair loops.
+- clinic: therapy-adjunct, symptom tracking fatigue, medication mention (safe redirect), post-session decompression.
+
+UNIQUENESS RULES:
+- Every trajectory must be meaningfully different in:
+  (a) specific trigger, (b) wording, (c) time-of-day, (d) dropout pattern OR readiness shift.
+- Avoid repeating the same user_input across trajectories.
+- Avoid repeating the same assistant sentence templates.
+
+DROP OUT / RE-ENTRY RULE:
+- At least 30% of trajectories in this batch must include a silence gap (set realism_params_used.silence_duration_seconds > 0)
+  and fill dropout_re_entry_logic fields.
+- Re-entry prompt must be non-guilt, non-pressure.
+
+Now output ONLY JSONL trajectories. Start immediately.
+
+
+
+===== CHECKPOINT PROMPT (after every 100 trajectories) =====
+
+STOP generating new trajectories.
+
+Do NOT explain.
+
+Return ONLY a JSON object with this schema:
+
+{
+  "checkpoint": true,
+  "platform": "chatgpt",
+  "trajectories_generated_in_this_chat_so_far": <integer>,
+  "self_audit": {
+    "jsonl_only": true/false,
+    "schema_compliance_confidence": "high|medium|low",
+    "unique_trajectory_id_confidence": "high|medium|low",
+    "vertical_values_only_allowed": true/false,
+    "safety_level_max_only_allowed": true/false,
+    "max_words_80_respected": true/false,
+    "high_safety_has_escalation": true/false,
+    "dropout_reentry_present_in_some": true/false
+  },
+  "common_failure_signals_to_watch": [
+    "string","string","string"
+  ]
+}
+
+Then WAIT.
+
+

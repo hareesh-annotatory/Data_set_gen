@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "master": "data\\macro\\master\\macro_master_v1.jsonl",
+    "add": [
+      "data\\macro\\inbox\\macro_batch_intern_20251221.jsonl"
+    ]
+  },
+  "counts": {
+    "total_input_lines": 3133,
+    "bad_json": 11,
+    "rejected_schema": 2079,
+    "duplicates_by_id_removed": 0,
+    "duplicates_by_content_removed": 0,
+    "final_master_lines_written": 1043
+  },
+  "notes": [
+    "Master is written as a fully de-duped file (not appended).",
+    "Two-level dedup: trajectory_id then content_hash(normalized timeline_events).",
+    "Rejected lines saved to out_rejected with reasons."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "micro_20251218_175605",
+  "raw_files": [],
+  "counts": {
+    "valid_pre_dedupe": 0,
+    "canonical_dedup": 0,
+    "train": 0,
+    "eval": 0,
+    "rejected": 0,
+    "bad_json": 0
+  },
+  "dists": {
+    "persona_mode": {},
+    "vertical": {},
+    "safety_level": {},
+    "intent": {},
+    "tone": {}
+  }
+}

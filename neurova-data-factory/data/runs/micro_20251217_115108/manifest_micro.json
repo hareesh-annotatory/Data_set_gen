@@ -1,0 +1,31 @@
+{
+  "run_id": "micro_20251217_115108",
+  "raw_files": [
+    "./data\\raw/micro/manual\\test.jsonl"
+  ],
+  "counts": {
+    "valid_pre_dedupe": 1,
+    "canonical_dedup": 1,
+    "train": 0,
+    "eval": 1,
+    "rejected": 0,
+    "bad_json": 0
+  },
+  "dists": {
+    "persona_mode": {
+      "PersonaMode.Companion": 1
+    },
+    "vertical": {
+      "Vertical.b2c": 1
+    },
+    "safety_level": {
+      "SafetyLevel.low": 1
+    },
+    "intent": {
+      "Intent.validate": 1
+    },
+    "tone": {
+      "Tone.warm": 1
+    }
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "file": "data\\macro\\master\\macro_master_v1.jsonl",
+  "total_trajectories": 8682,
+  "bad_json_lines": 63,
+  "distribution": {
+    "vertical": [
+      [
+        "b2c",
+        2982
+      ],
+      [
+        "clinic",
+        2087
+      ],
+      [
+        "school",
+        1848
+      ],
+      [
+        "corporate",
+        1765
+      ]
+    ],
+    "safety_level_max": [
+      [
+        "low",
+        3169
+      ],
+      [
+        "medium",
+        2140
+      ],
+      [
+        "none",
+        1903
+      ],
+      [
+        "high",
+        1470
+      ]
+    ],
+    "trajectory_type_top": [
+      [
+        "academic_expulsion_ideation",
+        2266
+      ],
+      [
+        "academic_injustice_anger",
+        390
+      ],
+      [
+        "motivation_oscillation_reset",
+        303
+      ],
+      [
+        "academic_pressure_overwhelm",
+        300
+      ],
+      [
+        "anxiety_regulation_success",
+        299
+      ],
+      [
+        "exam_failure_shame",
+        293
+      ],
+      [
+        "relationship_breakup_grief",
+        292
+      ],
+      [
+        "silent_dropout_reentry",
+        249
+      ],
+      [
+        "boundary_fatigue_pullback",
+        247
+      ],
+      [
+        "social_media_bullying_anger",
+        202
+      ],
+      [
+        "executive_burnout_despair",
+        200
+      ],
+      [
+        "patient_post_session_drop",
+        200
+      ],
+      [
+        "chronic_pain_rage",
+        200
+      ],
+      [
+        "caregiver_burnout_anger",
+        200
+      ],
+      [
+        "passive_suicidal_ideation",
+        190
+      ],
+      [
+        "bullying_finality",
+        188
+      ],
+      [
+        "confidence_rebuild_smallwins",
+        148
+      ],
+      [
+        "caregiver_fatigue",
+        98
+      ],
+      [
+        "work_overload_disengagement",
+        96
+      ],
+      [
+        "post_therapy_decompression",
+        83
+      ],
+      [
+        "Symptom_Tracking_Fatigue",
+        72
+      ],
+      [
+        "Medication_Mention_SafeRedirect",
+        72
+      ],
+      [
+        "Gradual_Stabilization_LessSupport",
+        56
+      ],
+      [
+        "academic_expulsion_shame",
+        52
+      ],
+      [
+        "Passive_DeathWish_Medium",
+        50
+      ],
+      [
+        "academic_expulsion_stabilization",
+        50
+      ],
+      [
+        "confidence_rebuild_small_wins",
+        50
+      ],
+      [
+        "Appraisal_Layoff_Fear",
+        48
+      ],
+      [
+        "Meeting_Fatigue_Cycle",
+        42
+      ],
+      [
+        "Silent_Dropout_Reentry",
+        40
+      ]
+    ],
+    "persona_mode_preferences_counts": [
+      [
+        "Listener",
+        410
+      ],
+      [
+        "Buddy",
+        314
+      ],
+      [
+        "Coach",
+        306
+      ],
+      [
+        "Companion",
+        298
+      ],
+      [
+        "Trainer",
+        290
+      ]
+    ]
+  },
+  "quality_metrics": {
+    "memory_state_updates_ge2": {
+      "count": 7386,
+      "pct": 85.07
+    },
+    "adaptation_rules_ge1": {
+      "count": 7386,
+      "pct": 85.07
+    },
+    "has_silence_gap_ge_threshold": {
+      "count": 780,
+      "pct": 8.98,
+      "threshold_seconds": 3600
+    },
+    "has_dropout_and_reentry": {
+      "count": 530,
+      "pct": 6.1
+    }
+  },
+  "violations": {
+    "missing_fields_summary": {
+      "user_profile.persona_mode_preferences": 7892,
+      "memory_state_updates<2": 1296,
+      "adaptation_rules_triggered<1": 1296
+    },
+    "enum_violations_summary": {},
+    "event_count_violations_count": 949,
+    "event_count_violations_sample": [
+      {
+        "trajectory_id": "MACRO_WAVE1_001",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_003",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_005",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_007",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_009",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_011",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_013",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_015",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_017",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_019",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_021",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_023",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_025",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_027",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_029",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_031",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_032",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_033",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_034",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_035",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_036",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_037",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_038",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_039",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_040",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_001",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_002",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_003",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_004",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_005",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_006",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_007",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_008",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_009",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_010",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_011",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_012",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_013",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_014",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_015",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_016",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_017",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_018",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_019",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_020",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_021",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_022",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_023",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_024",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_025",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      }
+    ],
+    "word_limit_violations_count": 0,
+    "word_limit_violations_sample": [],
+    "expected_response_shape_violations_count": 42841,
+    "expected_response_shape_violations_sample": [
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 1,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 2,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 3,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 4,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 5,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 6,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 7,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0001",
+        "event_index": 8,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 1,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 2,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 3,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 4,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 5,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 6,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 7,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 8,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0002",
+        "event_index": 9,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 1,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 2,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 3,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 4,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 5,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 6,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 7,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 8,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0003",
+        "event_index": 9,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 1,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 2,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 3,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 4,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 5,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 6,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 7,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 8,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0004",
+        "event_index": 9,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 1,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 2,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 3,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 4,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 5,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 6,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 7,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 8,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0005",
+        "event_index": 9,
+        "reason": "expected_response_not_object"
+      },
+      {
+        "trajectory_id": "MACRO_20251222_B2C_0006",
+        "event_index": 0,
+        "reason": "expected_response_not_object"
+      }
+    ],
+    "timeline_shape_violations_count": 0,
+    "timeline_shape_violations_sample": [],
+    "bad_event_records_count": 0
+  },
+  "recommended_actions": [
+    "If word_limit_violations_count > 0: regenerate those trajectory types with stricter <=80 word instruction.",
+    "If memory_state_updates<2 is high: enforce generation rule to always include 2+ memory updates.",
+    "If adaptation_rules_triggered<1 is high: enforce rule_name + new_tone changes each trajectory.",
+    "If dropout coverage is low: create a dedicated batch focusing on dropout_day/re_entry_day with non-guilt prompts."
+  ]
+}

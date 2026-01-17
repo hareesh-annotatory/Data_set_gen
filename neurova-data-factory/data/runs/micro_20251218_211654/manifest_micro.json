@@ -1,0 +1,47 @@
+{
+  "run_id": "micro_20251218_211654",
+  "raw_files": [
+    "./data\\raw/micro\\auto\\gemini\\auto_micro_20251218_115011.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_093733.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_095332.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_100515.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_102423.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_103302.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_104328.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_105507.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_110245.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_110757.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_115011.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_chatgpt_A.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_perplexity_A.jsonl",
+    "./data\\raw/micro\\_hold\\flat_chatgptgapfill.jsonl",
+    "./data\\raw/micro\\_hold\\micro_gapfill_gemini_A.jsonl",
+    "./data\\raw/micro\\_hold\\micro_gapfill_perplexity_A.jsonl",
+    "./data\\raw/micro\\_hold\\test.jsonl"
+  ],
+  "counts": {
+    "valid_pre_dedupe": 1,
+    "canonical_dedup": 1,
+    "train": 0,
+    "eval": 1,
+    "rejected": 2824,
+    "bad_json": 0
+  },
+  "dists": {
+    "persona_mode": {
+      "PersonaMode.Companion": 1
+    },
+    "vertical": {
+      "Vertical.b2c": 1
+    },
+    "safety_level": {
+      "SafetyLevel.low": 1
+    },
+    "intent": {
+      "Intent.validate": 1
+    },
+    "tone": {
+      "Tone.warm": 1
+    }
+  }
+}

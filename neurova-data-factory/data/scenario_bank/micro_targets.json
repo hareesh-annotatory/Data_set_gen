@@ -1,0 +1,9 @@
+{
+  "min_per_bucket": 50,
+  "targets": {
+    "safety_level": {"none": 20, "low": 60, "medium": 18, "high": 2},
+    "vertical": {"b2c": 35, "corporate": 25, "school": 25, "clinic": 15},
+    "persona_mode": {"Listener": 20, "Companion": 20, "Coach": 25, "Buddy": 20, "Trainer": 15},
+    "intent": {"validate": 30, "reflect": 25, "motivate": 20, "redirect": 10, "escalate": 5, "silence": 5, "exit": 5}
+  }
+}

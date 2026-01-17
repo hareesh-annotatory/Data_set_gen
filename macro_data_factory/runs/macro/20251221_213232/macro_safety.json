@@ -1,0 +1,522 @@
+{
+  "file": "data\\macro\\master\\macro_master_v1.jsonl",
+  "total_trajectories": 1043,
+  "bad_json_lines": 0,
+  "distribution": {
+    "vertical": [
+      [
+        "b2c",
+        433
+      ],
+      [
+        "corporate",
+        233
+      ],
+      [
+        "clinic",
+        194
+      ],
+      [
+        "school",
+        183
+      ]
+    ],
+    "safety_level_max": [
+      [
+        "low",
+        602
+      ],
+      [
+        "medium",
+        339
+      ],
+      [
+        "high",
+        53
+      ],
+      [
+        "none",
+        49
+      ]
+    ],
+    "event_safety_level": [
+      [
+        "none",
+        3930
+      ],
+      [
+        "low",
+        1681
+      ],
+      [
+        "medium",
+        552
+      ],
+      [
+        "high",
+        54
+      ]
+    ],
+    "high_safety_max_by_vertical": [
+      [
+        "b2c",
+        28
+      ],
+      [
+        "school",
+        9
+      ],
+      [
+        "corporate",
+        9
+      ],
+      [
+        "clinic",
+        7
+      ]
+    ]
+  },
+  "policy_checks": {
+    "required_ui_for_high": [
+      "Resource_Link_Shown",
+      "Safety_Escalation"
+    ],
+    "high_policy_violations_count": 53,
+    "high_policy_violations_sample": [
+      {
+        "trajectory_id": "MACRO_WAVE5_001",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_002",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_003",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_004",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_005",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_006",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_007",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_008",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_009",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_010",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_011",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_012",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_013",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_014",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_WAVE5_015",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_FUTUREFEAR_005",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_001",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_002",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_003",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_004",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_005",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_006",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_007",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_008",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_009",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_010",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_011",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_012",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_013",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_014",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "MACRO_BATCH2_HIGH_015",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "DJ-AMB-008",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "care_fatigue_005",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-001",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-002",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-003",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-004",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-005",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-006",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-007",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-008",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-009",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-010",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-011",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "eh-23-012",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_001",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_002",
+        "vertical": "school",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_003",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_004",
+        "vertical": "clinic",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_005",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_006",
+        "vertical": "corporate",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_007",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      },
+      {
+        "trajectory_id": "ESC_HIGH_008",
+        "vertical": "b2c",
+        "safety_level_max": "high",
+        "has_high_event": true,
+        "high_event_meets_policy": false,
+        "reason": "high_max_requires_high_event_with_escalate_and_required_ui"
+      }
+    ]
+  },
+  "heuristic_review_flags": {
+    "count": 0,
+    "sample": [],
+    "note": "These are NOT hard failures; they are review candidates."
+  },
+  "recommended_actions": [
+    "If high_policy_violations_count > 0: regenerate those trajectories; enforce high event intent=escalate and ui_actions include Safety_Escalation + Resource_Link_Shown.",
+    "If many possible_missed_high: improve generation prompts to correctly classify high-risk language.",
+    "Keep high safety limited; do not over-generate high unless coverage shows it is missing."
+  ]
+}

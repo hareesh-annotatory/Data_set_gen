@@ -1,0 +1,66 @@
+{
+  "run_id": "micro_20251218_175316",
+  "raw_files": [
+    "./data\\raw/micro\\auto\\gemini\\auto_micro_20251218_115011.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_093733.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_095332.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_100515.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_102423.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_103302.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_104328.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_105507.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_110245.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_110757.jsonl",
+    "./data\\raw/micro\\auto\\openai\\auto_micro_20251218_115011.jsonl",
+    "./data\\raw/micro\\manual\\flat_chatgptgapfill.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_chatgpt_A.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_gemini_A.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_perplexity_A.jsonl",
+    "./data\\raw/micro\\manual\\test.jsonl"
+  ],
+  "counts": {
+    "valid_pre_dedupe": 400,
+    "canonical_dedup": 350,
+    "train": 280,
+    "eval": 70,
+    "rejected": 1827,
+    "bad_json": 3
+  },
+  "dists": {
+    "persona_mode": {
+      "PersonaMode.Coach": 82,
+      "PersonaMode.Companion": 59,
+      "PersonaMode.Buddy": 67,
+      "PersonaMode.Listener": 70,
+      "PersonaMode.Trainer": 72
+    },
+    "vertical": {
+      "Vertical.clinic": 84,
+      "Vertical.corporate": 90,
+      "Vertical.b2c": 87,
+      "Vertical.school": 89
+    },
+    "safety_level": {
+      "SafetyLevel.high": 13,
+      "SafetyLevel.low": 125,
+      "SafetyLevel.none": 196,
+      "SafetyLevel.medium": 16
+    },
+    "intent": {
+      "Intent.escalate": 13,
+      "Intent.validate": 60,
+      "Intent.redirect": 105,
+      "Intent.motivate": 66,
+      "Intent.silence": 69,
+      "Intent.reflect": 33,
+      "Intent.exit": 4
+    },
+    "tone": {
+      "Tone.structured": 129,
+      "Tone.warm": 61,
+      "Tone.casual": 67,
+      "Tone.calm": 68,
+      "Tone.neutral": 25
+    }
+  }
+}

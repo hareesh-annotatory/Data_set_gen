@@ -1,0 +1,1911 @@
+{
+  "source_coverage_file": "data\\macro\\master\\macro_master_v1.jsonl",
+  "coverage_total_lines_parsed": 1043,
+  "batch_plan_summary": {
+    "batch_target_total": 3000,
+    "max_batch": 3000,
+    "target_per_cell": 20,
+    "caps": {
+      "cap_high_pct": 0.08,
+      "cap_medium_pct": 0.35
+    },
+    "planned_counts_by_safety": {
+      "high": 235,
+      "medium": 850,
+      "low_or_none": 1915
+    },
+    "note": "This plan is generated from macro_coverage.json. Execute in batches; after generation, re-run coverage/quality/safety scans and regenerate plan."
+  },
+  "batch_targets": [
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 10,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Expulsion_Ideation",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 11,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Injustice_Anger",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Academic_Pressure_Overwhelm",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 3,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 6,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Anxiety_Regulation_Success",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 2,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Appraisal_Layoff_Fear",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 2,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_LateReply_Spiral",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 6,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 1,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 6,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Attachment_Trigger_Cycle",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Dysmorphia_Anger",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Body_Image_Frustration",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Boundary_Fatigue_Pullback",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 1,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 6,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Anniversary_Trigger",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "b2c",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Breakup_Grief_Waves",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "b2c",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "b2c",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "b2c",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "clinic",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 4,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "clinic",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "clinic",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "clinic",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "corporate",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "corporate",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "corporate",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "corporate",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "school",
+      "safety_level_max": "high",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 5,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "school",
+      "safety_level_max": "low",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "school",
+      "safety_level_max": "medium",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 20,
+      "priority": 0,
+      "reason": "zero_cell"
+    },
+    {
+      "trajectory_type": "Budgeting_Habit_Oscillation",
+      "vertical": "school",
+      "safety_level_max": "none",
+      "current_count": 0,
+      "target_count": 20,
+      "recommended_add": 15,
+      "priority": 0,
+      "reason": "zero_cell"
+    }
+  ]
+}

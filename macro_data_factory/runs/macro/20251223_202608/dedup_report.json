@@ -1,0 +1,9 @@
+{
+  "total_input_lines": 8745,
+  "bad_json": 63,
+  "rejected_schema": 0,
+  "duplicates_removed": 3125,
+  "detail_dupes_in_master": 3112,
+  "detail_dupes_in_new": 13,
+  "final_written": 5557
+}

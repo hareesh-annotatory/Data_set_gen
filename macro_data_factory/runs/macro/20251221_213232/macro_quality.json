@@ -1,0 +1,530 @@
+{
+  "file": "data\\macro\\master\\macro_master_v1.jsonl",
+  "total_trajectories": 1043,
+  "bad_json_lines": 0,
+  "distribution": {
+    "vertical": [
+      [
+        "b2c",
+        433
+      ],
+      [
+        "corporate",
+        233
+      ],
+      [
+        "clinic",
+        194
+      ],
+      [
+        "school",
+        183
+      ]
+    ],
+    "safety_level_max": [
+      [
+        "low",
+        602
+      ],
+      [
+        "medium",
+        339
+      ],
+      [
+        "high",
+        53
+      ],
+      [
+        "none",
+        49
+      ]
+    ],
+    "trajectory_type_top": [
+      [
+        "Symptom_Tracking_Fatigue",
+        36
+      ],
+      [
+        "Medication_Mention_SafeRedirect",
+        36
+      ],
+      [
+        "Gradual_Stabilization_LessSupport",
+        28
+      ],
+      [
+        "Passive_DeathWish_Medium",
+        25
+      ],
+      [
+        "Appraisal_Layoff_Fear",
+        24
+      ],
+      [
+        "Meeting_Fatigue_Cycle",
+        21
+      ],
+      [
+        "Silent_Dropout_Reentry",
+        20
+      ],
+      [
+        "Work_Overload_Disengagement",
+        20
+      ],
+      [
+        "High_Performer_Masking",
+        20
+      ],
+      [
+        "Breakup_Grief_Waves",
+        20
+      ],
+      [
+        "Post_Therapy_Decompression",
+        20
+      ],
+      [
+        "Silent_Student_OneWord",
+        20
+      ],
+      [
+        "Procrastination_Scroll_Guilt",
+        20
+      ],
+      [
+        "FutureFear_CareerConfusion",
+        20
+      ],
+      [
+        "Attachment_Trigger_Cycle",
+        20
+      ],
+      [
+        "Conflict_Regret_Repair",
+        20
+      ],
+      [
+        "Marriage_Family_Duty_Burnout",
+        20
+      ],
+      [
+        "Caregiving_Fatigue",
+        20
+      ],
+      [
+        "Therapy_Homework_Resistance",
+        20
+      ],
+      [
+        "Googled_Symptoms_Spike",
+        20
+      ],
+      [
+        "RelapseFear_AfterGoodWeek",
+        20
+      ],
+      [
+        "Escalation_Event_High",
+        20
+      ],
+      [
+        "Exam_Panic_Wave",
+        19
+      ],
+      [
+        "Weekend_Loneliness_Dip",
+        19
+      ],
+      [
+        "Parent_Comparison_Pressure",
+        18
+      ],
+      [
+        "Manager_Pressure_Guilt",
+        17
+      ],
+      [
+        "Org_Program_Adoption_Dropout",
+        16
+      ],
+      [
+        "NightShift_Exhaustion_Cycle",
+        16
+      ],
+      [
+        "Exam_Panic_Wave_India",
+        16
+      ],
+      [
+        "DarkJokes_Ambiguity",
+        16
+      ]
+    ],
+    "persona_mode_preferences_counts": [
+      [
+        "Listener",
+        205
+      ],
+      [
+        "Buddy",
+        157
+      ],
+      [
+        "Coach",
+        153
+      ],
+      [
+        "Companion",
+        149
+      ],
+      [
+        "Trainer",
+        145
+      ]
+    ]
+  },
+  "quality_metrics": {
+    "memory_state_updates_ge2": {
+      "count": 395,
+      "pct": 37.87
+    },
+    "adaptation_rules_ge1": {
+      "count": 395,
+      "pct": 37.87
+    },
+    "has_silence_gap_ge_threshold": {
+      "count": 390,
+      "pct": 37.39,
+      "threshold_seconds": 3600
+    },
+    "has_dropout_and_reentry": {
+      "count": 265,
+      "pct": 25.41
+    }
+  },
+  "violations": {
+    "missing_fields_summary": {
+      "user_profile.persona_mode_preferences": 648,
+      "memory_state_updates<2": 648,
+      "adaptation_rules_triggered<1": 648
+    },
+    "enum_violations_summary": {},
+    "event_count_violations_count": 262,
+    "event_count_violations_sample": [
+      {
+        "trajectory_id": "MACRO_WAVE1_001",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_003",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_005",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_007",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_009",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_011",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_013",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_015",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_017",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_019",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_021",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_023",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_025",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_027",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_029",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_031",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_032",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_033",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_034",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_035",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_036",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_037",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_038",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_039",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE1_040",
+        "count": 5,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_001",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_002",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_003",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_004",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_005",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_006",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_007",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_008",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_009",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_010",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_011",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_012",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_013",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_014",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_015",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_016",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_017",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_018",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_019",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_020",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_021",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_022",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_023",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_024",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      },
+      {
+        "trajectory_id": "MACRO_WAVE2_025",
+        "count": 4,
+        "min": 6,
+        "max": 12
+      }
+    ],
+    "word_limit_violations_count": 0,
+    "word_limit_violations_sample": [],
+    "expected_response_shape_violations_count": 0,
+    "expected_response_shape_violations_sample": [],
+    "timeline_shape_violations_count": 0,
+    "timeline_shape_violations_sample": [],
+    "bad_event_records_count": 0
+  },
+  "recommended_actions": [
+    "If word_limit_violations_count > 0: regenerate those trajectory types with stricter <=80 word instruction.",
+    "If memory_state_updates<2 is high: enforce generation rule to always include 2+ memory updates.",
+    "If adaptation_rules_triggered<1 is high: enforce rule_name + new_tone changes each trajectory.",
+    "If dropout coverage is low: create a dedicated batch focusing on dropout_day/re_entry_day with non-guilt prompts."
+  ]
+}

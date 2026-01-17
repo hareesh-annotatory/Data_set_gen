@@ -1,0 +1,54 @@
+{
+  "run_id": "micro_20251217_172440",
+  "raw_files": [
+    "./data\\raw/micro\\manual\\micro_gapfill_chatgpt_A.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_gemini_A.jsonl",
+    "./data\\raw/micro\\manual\\micro_gapfill_perplexity_A.jsonl",
+    "./data\\raw/micro\\manual\\test.jsonl"
+  ],
+  "counts": {
+    "valid_pre_dedupe": 1053,
+    "canonical_dedup": 954,
+    "train": 763,
+    "eval": 191,
+    "rejected": 5,
+    "bad_json": 5
+  },
+  "dists": {
+    "persona_mode": {
+      "PersonaMode.Listener": 187,
+      "PersonaMode.Coach": 252,
+      "PersonaMode.Trainer": 140,
+      "PersonaMode.Companion": 184,
+      "PersonaMode.Buddy": 191
+    },
+    "vertical": {
+      "Vertical.corporate": 256,
+      "Vertical.b2c": 247,
+      "Vertical.clinic": 196,
+      "Vertical.school": 255
+    },
+    "safety_level": {
+      "SafetyLevel.none": 335,
+      "SafetyLevel.low": 457,
+      "SafetyLevel.medium": 135,
+      "SafetyLevel.high": 27
+    },
+    "intent": {
+      "Intent.exit": 50,
+      "Intent.escalate": 45,
+      "Intent.redirect": 217,
+      "Intent.reflect": 135,
+      "Intent.validate": 235,
+      "Intent.motivate": 162,
+      "Intent.silence": 110
+    },
+    "tone": {
+      "Tone.neutral": 98,
+      "Tone.casual": 196,
+      "Tone.structured": 302,
+      "Tone.calm": 179,
+      "Tone.warm": 179
+    }
+  }
+}

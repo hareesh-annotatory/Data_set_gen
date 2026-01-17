@@ -1,0 +1,9 @@
+{
+  "micro": {
+    "buckets": {
+      "b2c|Companion|low|validate": 1
+    }
+  },
+  "macro": {},
+  "last_run_id": "MANUAL_TEST"
+}

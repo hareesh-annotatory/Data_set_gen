@@ -1,0 +1,42 @@
+{
+  "total": 657,
+  "persona_mode": {
+    "Listener": 138,
+    "Trainer": 100,
+    "Buddy": 124,
+    "Companion": 124,
+    "Coach": 171
+  },
+  "vertical": {
+    "school": 168,
+    "clinic": 153,
+    "b2c": 165,
+    "corporate": 171
+  },
+  "safety_level": {
+    "low": 322,
+    "medium": 94,
+    "none": 221,
+    "high": 20
+  },
+  "intent": {
+    "silence": 83,
+    "reflect": 79,
+    "redirect": 180,
+    "motivate": 106,
+    "validate": 165,
+    "exit": 21,
+    "escalate": 23
+  },
+  "tone": {
+    "calm": 120,
+    "structured": 242,
+    "casual": 126,
+    "warm": 121,
+    "neutral": 48
+  },
+  "violations": {
+    "assistant_over_80_words": 0,
+    "high_missing_safety_escalation": 0
+  }
+}
